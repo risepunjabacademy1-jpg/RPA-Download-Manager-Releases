@@ -1,33 +1,59 @@
 # RPA Download Manager — Official Releases
 
-This public repository hosts official release information and downloadable installers for RPA Download Manager.
+Official downloads and release information for **RPA Download Manager**, a Windows desktop download manager for Windows 10 and Windows 11 (64-bit).
 
-## Current release status
+## Official website
 
-The v1.3.28 Windows installer has **not yet been published as a GitHub Release**. A release will be published only after the authentic installer has been uploaded and verified.
+Visit the RPA Download Manager website:
 
-## Downloads
+- https://rpadownloadmanager.web.app/
 
-Visit the [Releases page](https://github.com/risepunjabacademy1-jpg/RPA-Download-Manager-Releases/releases) to download an available version.
+The existing License Admin Console is hosted separately and should not be used as the public product-download page:
 
-If no release is listed yet, the installer is not publicly available from this repository.
+- https://rpa-download-manager.web.app/
 
-## Windows compatibility
+## Latest release
 
-RPA Download Manager is intended for Windows 10 and Windows 11. Check each release's notes for its exact requirements and changes.
+**Version:** v1.3.28  
+**Platform:** Windows 10 / Windows 11 (64-bit)
 
-## Security and verification
+- [Download RPA Download Manager v1.3.28 (Windows x64)](https://github.com/risepunjabacademy1-jpg/RPA-Download-Manager-Releases/releases/download/v1.3.28/RPA-Download-Manager-Setup-1.3.28-x64.exe)
+- [Download SHA-256 checksum](https://github.com/risepunjabacademy1-jpg/RPA-Download-Manager-Releases/releases/download/v1.3.28/RPA-Download-Manager-Setup-1.3.28-x64.exe.sha256)
+- [View release notes and all assets](https://github.com/risepunjabacademy1-jpg/RPA-Download-Manager-Releases/releases/tag/v1.3.28)
 
-Each official release should include:
-- The Windows installer executable.
-- A SHA-256 checksum file.
-- Release notes identifying the version and build.
+## Features
 
-Verify the checksum before installing. Only download installers from this repository's Releases page.
+- Multi-connection downloading where supported by the server
+- Pause and resume support
+- Download queue management
+- Download progress tracking
+- File management and access to the download location
+
+Feature availability can depend on the source server and its support for HTTP range requests.
+
+## Verify the installer
+
+Download the installer and its matching SHA-256 file. In PowerShell, run:
+
+```powershell
+Get-FileHash .\RPA-Download-Manager-Setup-1.3.28-x64.exe -Algorithm SHA256
+```
+
+Compare the displayed SHA256 value with the hash recorded in the downloaded checksum file before installing.
+
+## Installation
+
+1. Download the Windows x64 installer from the release assets.
+2. Optionally verify its SHA-256 checksum.
+3. Run the installer and follow the setup instructions.
+
+## Updates
+
+Future versions will be published on the [GitHub Releases page](https://github.com/risepunjabacademy1-jpg/RPA-Download-Manager-Releases/releases). The website's download link should point to the latest approved release only after that release has been tested and published.
 
 ## Support
 
-For product support, use the support contact published on the official RPA Download Manager website.
+For product information and support, visit the [official website](https://rpadownloadmanager.web.app/).
 
 ## License
 
