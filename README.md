@@ -2,15 +2,13 @@
 
 Official downloads and release information for **RPA Download Manager**, a Windows desktop download manager for Windows 10 and Windows 11 (64-bit).
 
-## Official website
+## Website status
 
-Visit the RPA Download Manager website:
+The public product website URL is being re-verified. The Firebase Hosting address currently confirmed as the RPA License Admin Console is:
 
 - https://rpadownloadmanager.web.app/
 
-The existing License Admin Console is hosted separately and should not be used as the public product-download page:
-
-- https://rpa-download-manager.web.app/
+This is a private administrator interface, not the public product-download website. Do not use it as the public website link. The public website address will be added here after the Hosting site mapping and live content are confirmed.
 
 ## Latest release
 
@@ -53,7 +51,7 @@ Future versions will be published on the [GitHub Releases page](https://github.c
 
 ## Support
 
-For product information and support, visit the [official website](https://rpadownloadmanager.web.app/).
+A public support contact and verified public website link will be added after the website setup is finalized. For now, use the GitHub [Releases page](https://github.com/risepunjabacademy1-jpg/RPA-Download-Manager-Releases/releases) for downloads and release information.
 
 ## License
 
